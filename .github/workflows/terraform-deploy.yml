@@ -30,5 +30,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_wrapper: false
       - run: terraform init
       - run: terraform apply -auto-approve
+      - run: |
+          echo "Deployed at: $(date -u +'%Y-%m-%d %H:%M:%S UTC')" >> $GITHUB_STEP_SUMMARY
+          echo "URL: $(terraform output -raw app_url)" >> $GITHUB_STEP_SUMMARY
