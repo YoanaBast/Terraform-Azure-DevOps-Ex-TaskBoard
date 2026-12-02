@@ -9,6 +9,13 @@ terraform {
       version = "3.5.1"
     }
   }
+
+  backend "azurerm" {
+    resource_group_name  = "tfstate-rg"
+    storage_account_name = "yoanatfstate123"
+    container_name       = "tfstate"
+    key                  = "taskboard.tfstate"
+  }
 }
 
 provider "azurerm" {
