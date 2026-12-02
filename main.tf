@@ -98,3 +98,7 @@ resource "azurerm_app_service_source_control" "app_service_source_control" {
   repo_url               = var.github_url
   use_manual_integration = true
 }
+
+output "app_url" {
+  value = "https://${azurerm_linux_web_app.app.default_hostname}"
+}
