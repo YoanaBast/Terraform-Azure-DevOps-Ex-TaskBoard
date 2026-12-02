@@ -1,0 +1,8 @@
+resource_group_name    = "myRG"
+app_service_plan_name  = "myPlan"
+app_service_name       = "MyAppAmazeYoanaBanana"
+sql_server_name        = "mssqlserver"
+sql_database_name      = "mssqldb"
+sql_admin_username     = "missadministrator"
+sql_firewall_rule_name = "mssql-fw"
+github_url             = "https://github.com/YoanaBast/TerraformExTaskBoard"
